@@ -1,7 +1,7 @@
 <!-- OVERVIEW_START -->
 > **8x SSR-SMD4 - IoTextra SSR Small**
 >
-> 8-channel solid-state relay module · SPST-NO · galvanic isolation · 5000 VRMS · on-resistance from 0.05 Ω
+> 8-channel solid-state relay module · SPST-NO · galvanic isolation · 5000 VRMS · on-resistance from 0.1 Ω
 >
 > GPIO and/or I²C modes · HOST and Qwiic connectors · 47×56 mm · 5 VDC supply
 >
