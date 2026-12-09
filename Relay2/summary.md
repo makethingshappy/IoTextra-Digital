@@ -1,0 +1,1 @@
+4 SPDT relays, up to 10A, 250VAC/30VDC, 4000Vrms. GPIO/I2C.
