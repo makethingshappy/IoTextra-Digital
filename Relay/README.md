@@ -3,7 +3,7 @@
 >
 > 4 SPST relays · 4 latching DPDT relays · state retained without coil power · LED state indication on all 8 channels
 >
-> SPST contacts 250 VAC / 30 VDC / 5 A, direct GPIO control · latching contacts 250 VAC / 220 VDC / 2 A, control via I²C → TCA9534 → DRV8837C
+> SPST contacts 250 VAC / 30 VDC / 5 A, direct GPIO control · latching contacts max 250 VAC / 220 VDC, max 2 A, max 60 W / 125 VA, control via I²C → TCA9534 → DRV8837C
 >
 > Works with Raspberry Pi, Raspberry Pi Pico / Pico 2 (RP2040 / RP2350) and ESP32
 >
