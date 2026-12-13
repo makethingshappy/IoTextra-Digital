@@ -22,8 +22,8 @@ modes:
 
 mounting:
   iotsmart_v_host:          # Smart mode: IoTsmart with V-HOST connector
-    direct: ['040203302210', '040203302211', '040203302311', '040203302110']
+    direct: ['040203302210', '040203302211', '040203302311']
     spacer_or_cable: []
   iotbase:                  # Mezzanine mode: IoTbase carrier board
-    direct: ['040203302210', '040203302211', '040203302311', '040203302110']
+    direct: ['040203302210', '040203302211', '040203302311']
     spacer_or_cable: []
