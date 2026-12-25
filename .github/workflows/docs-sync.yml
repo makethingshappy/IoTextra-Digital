@@ -322,6 +322,15 @@ jobs:
               rev = f'{vvv[0]}-{vvv[1:]}'          # 3-02
               dotted = f'{vvv[0]}.{vvv[1:]}'       # 3.02
               rev_dir = next((d for d in (f'{MODULE}/v{dotted}', f'{MODULE}/v.{dotted}') if os.path.isdir(d)), None)
+              if not rev_dir:
+                  # a folder may cover two revisions, e.g. Combo/v.3.03_and_v.3.04
+                  multi = sorted(d for d in glob.glob(f'{MODULE}/v*') if os.path.isdir(d)
+                                 and re.search(rf'(^|_)v\.?{re.escape(dotted)}($|_)', os.path.basename(d)))
+                  if len(multi) == 1:
+                      rev_dir = multi[0]
+                      log(f"- revision folder `{rev_dir}` (covers several revisions)")
+                  elif len(multi) > 1:
+                      raise SystemExit(f"ERROR: several folders contain revision {dotted}: {multi}")
               log(f"\n### Rev. {rev} (code `{code}`, variants: {', '.join(revs[code])})")
               if not rev_dir:
                   log(f"WARNING: no folder `{MODULE}/v{dotted}` or `{MODULE}/v.{dotted}` in the repo — skipped")
