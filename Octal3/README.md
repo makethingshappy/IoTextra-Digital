@@ -19,7 +19,7 @@
 <!-- OVERVIEW_END -->
 
 <!-- docs-sync:badges -->
-[![Node-RED](https://img.shields.io/badge/Node--RED-8f0000)](#software) [![MQTT](https://img.shields.io/badge/MQTT-0c447c)](#software) [![Blynk](https://img.shields.io/badge/Blynk-007a4a)](#software) [![Tasmota](https://img.shields.io/badge/Tasmota-d4680a)](#software)
+[![Node-RED](https://img.shields.io/badge/Node--RED-8f0000)](#software) [![MQTT](https://img.shields.io/badge/MQTT-0c447c)](#software) [![Blynk](https://img.shields.io/badge/Blynk-007a4a)](#software) [![Tasmota](https://img.shields.io/badge/Tasmota-d4680a)](#software) [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-0d7ab5)](#software)
 
 <!-- PRODUCT_START -->
 ## Buy IoTextra Octal3
@@ -32,7 +32,8 @@
 
 🔌 **Standalone:** Input states are read through the HOST connector; relay control is via the I²C bus using the onboard I/O expander.
 
-🧠 **Smart:** An IoTsmart module is inserted into the HOST connector. Input reading, relay control, and the 5V module supply are provided through HOST, powered from the IoTsmart module.
+🧠 **Smart:** An IoTsmart module is inserted into the HOST connector. Input reading, relay control, and the 5V module supply are provided through HOST, powered from the IoTsmart module.<br>
+*Exception: SKU 040304302311, 040304302309 can be installed only with a spacer (Height Extender) or via a cable connection.*
 
 🏗 **Mezzanine:** The module is installed into an IoTbase carrier board. Input reading, relay control, and the 5V module supply are provided through HOST.<br>
 *Exception: SKU 040304302311, 040304302309 can be installed only with a spacer (Height Extender) or via a cable connection.*
@@ -52,7 +53,17 @@
 
 ![Tasmota](https://img.shields.io/badge/Tasmota-d4680a)
 - [IoTextra Octal3 Tasmota template for IoTsmart ESP32-S3](https://github.com/makethingshappy/IoThome/blob/main/Tasmota_Templates/IoTsmart_ESP32-S3.md#iotextra-octal3)
+- [IoTextra Octal3 Tasmota template for IoTsmart XIAO + XIAO ESP32-S3](https://github.com/makethingshappy/IoThome/blob/main/Tasmota_Templates/IoTsmart_XIAO_XIAO-ESP32-S3.md#iotextra-octal3)
 - [IoTextra Octal3 Tasmota template for IoTbase NANO + Waveshare ESP32-S3-NANO](https://github.com/makethingshappy/IoThome/blob/main/Tasmota_Templates/IoTbase_Nano.md#iotextra-octal3)
+
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-0d7ab5)
+- [IoTextra Octal3 ESPHome config for IoTsmart ESP32-S3](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTsmart_ESP32-S3/iotextra-octal3-v3-02-iotsmart-esp32s3-v2-01-gpio.yaml)
+- [IoTextra Octal3 ESPHome config for IoTsmart XIAO + XIAO ESP32-S3](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTsmart_XIAO_XIAO-ESP32-S3/iotextra-octal3-v3-02-iotsmart-xiao-v2-01-xiao-esp32s3-gpio.yaml)
+- [IoTextra Octal3 ESPHome config for IoTbase PICO v.3.05 + Raspberry Pi Pico W](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_PICO_Raspberry-Pi-Pico-W/iotextra-octal3-v3-02-iotbase-pico-v3-05-pico-w-gpio.yaml)
+- [IoTextra Octal3 ESPHome config for IoTbase PICO v.3.06 + Raspberry Pi Pico W](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_PICO_Raspberry-Pi-Pico-W/iotextra-octal3-v3-02-iotbase-pico-v3-06-pico-w-gpio.yaml)
+- [IoTextra Octal3 ESPHome config for IoTbase PICO v.3.05 + Raspberry Pi Pico 2 W](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_PICO_Raspberry-Pi-Pico-2-W/iotextra-octal3-v3-02-iotbase-pico-v3-05-pico2-w-gpio.yaml)
+- [IoTextra Octal3 ESPHome config for IoTbase PICO v.3.06 + Raspberry Pi Pico 2 W](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_PICO_Raspberry-Pi-Pico-2-W/iotextra-octal3-v3-02-iotbase-pico-v3-06-pico2-w-gpio.yaml)
+- [IoTextra Octal3 ESPHome config for IoTbase NANO + Waveshare ESP32-S3-NANO](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_NANO_Waveshare-ESP32-S3-NANO/iotextra-octal3-v3-02-iotbase-nano-v3-06-ws-esp32s3-nano-gpio.yaml)
 <!-- SOFTWARE_END -->
 
 ![latching](latching.svg)
