@@ -7,7 +7,7 @@ revision: "3.02"
 # SPST relays RS1..RS4: direct from HOST.
 # Latching DPDT relays RL1..RL4: only via I2C. TCA9534 drives DRV8837 H-bridges (IN1/IN2);
 #   HOST AP5 = common nSLEEP of all four DRV8837 (high = enabled).
-#   Coil pulse direction: IN1=1, IN2=0 -> OUT1>OUT2; IN1=0, IN2=1 -> reverse; which direction is "set" to be confirmed on hardware.
+#   Coil pulse direction (verified on hardware): IN1=1, IN2=0 -> OUT1>OUT2 = set (on); IN1=0, IN2=1 -> reverse = reset (off).
 expander:
   chip: TCA9534
   address: "0x20-0x27 (TCA9534) / 0x38-0x3F (TCA9534A); A2..A0 set by SB1..SB3, closed = 0"

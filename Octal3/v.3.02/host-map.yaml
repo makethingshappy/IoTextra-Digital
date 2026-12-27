@@ -7,7 +7,7 @@ revision: "3.02"
 # Latching DPDT relays K1..K4: only via I2C. TCA9534 drives DRV8837 H-bridges (IN1/IN2);
 #   HOST AP5 = common nSLEEP of all four DRV8837 (10k pull-down on module: disabled by default, high = enabled).
 #   Pole 1 -> terminals K-COM/K-NO; pole 2 drives the status LED (no state readback to MCU).
-#   Coil pulse direction: IN1=1, IN2=0 -> OUT1>OUT2; IN1=0, IN2=1 -> reverse; which direction is "set" to be confirmed on hardware.
+#   Coil pulse direction (verified on hardware): IN1=1, IN2=0 -> OUT1>OUT2 = set (on); IN1=0, IN2=1 -> reverse = reset (off).
 expander:
   chip: TCA9534
   address: "0x20-0x27 (TCA9534) / 0x38-0x3F (TCA9534A); A2..A0 set by SW1, ON = 0"
